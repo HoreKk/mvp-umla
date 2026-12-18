@@ -15,7 +15,7 @@ const { url, thumbnail, line, index } = Astro.props;
 			Une main lave l'autre
 		</div>
 	)}
-	<p class="invisible ml-[25%] whitespace-wrap text-5xl font-semibold mt-3 font-rama-gothic">
+	<p class="invisible ml-[25%] whitespace-wrap text-5xl font-semibold mt-3 font-condensed">
 		"{line}"
 	</p>
 	<a href={url} target="_blank">
@@ -24,7 +24,7 @@ const { url, thumbnail, line, index } = Astro.props;
 			class="z-[2] relative shrink-0 w-full mx-auto object-center object-cover h-[500px]"
 		>
 	</a>
-	<p class="ml-[25%] z-10 whitespace-wrap text-5xl font-semibold mt-3 font-rama-gothic">
+	<p class="ml-[25%] z-10 whitespace-wrap text-5xl font-semibold mt-3 font-condensed">
 		"{line}"
 	</p>
 	{index == 0 && (

@@ -1,81 +1,17 @@
-@font-face {
-  font-family: 'Integral';
-  src: url('/fonts/Integral-CF/OTF/IntegralCF-Regular.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 85%;
-}
+/*
+ * Open-source fonts (SIL Open Font License 1.1), self-hosted through Fontsource.
+ * - Archivo (expanded width): headings and body
+ * - Oswald: condensed text (tracklist, date, lyric quotes)
+ * - Anton: vertical "Alpha Wann" side title
+ */
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/archivo/wdth-italic.css';
+@import '@fontsource/oswald/300.css';
+@import '@fontsource/oswald/400.css';
+@import '@fontsource/oswald/600.css';
+@import '@fontsource/anton/400.css';
 
-@font-face {
-  font-family: 'Integral';
-  src: url('/fonts/Integral-CF/OTF/IntegralCF-Bold.otf') format('opentype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 85%;
-}
-
-@font-face {
-  font-family: 'Integral';
-  src: url('/fonts/Integral-CF/OTF/IntegralCF-HeavyOblique.otf') format('opentype');
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
-  ascent-override: 85%;
-}
-
-
-@font-face {
-  font-family: 'Roswell';
-  src: url('/fonts/roswell_three_itc.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 95%;
-}
-
-@font-face {
-  font-family: 'Roswell';
-  src: url('/fonts/roswell_four_itc.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 95%;
-}
-
-@font-face {
-  font-family: 'Rama Gothic';
-  src: url('/fonts/rama_gothic_light.ttf') format('truetype');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 95%;
-}
-
-@font-face {
-  font-family: 'Rama Gothic';
-  src: url('/fonts/rama_gothic_regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 95%;
-}
-
-@font-face {
-  font-family: 'Rama Gothic';
-  src: url('/fonts/rama_gothic_semibold.ttf') format('truetype');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 95%;
-}
-
-@font-face {
-  font-family: 'Rama Gothic';
-  src: url('/fonts/rama_gothic_bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 95%;
+/* Archivo at its widest setting, for the extended-grotesk look */
+body {
+  font-stretch: 125%;
 }

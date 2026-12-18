@@ -28,3 +28,4 @@ npm run build   # static output in dist/
 
 - This is a fan project with no affiliation to Alpha Wann or Don Dada Records. The album artwork and photos belong to their owners.
 - The smooth-scroll helper in `src/scripts/gsapSmoothScroller.ts` is adapted from GreenSock's community `smoothScroll()` helper.
+- Fonts are open source (SIL OFL 1.1) and self-hosted through [Fontsource](https://fontsource.org): Archivo, Oswald and Anton.

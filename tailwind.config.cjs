@@ -3,9 +3,9 @@ module.exports = {
 	content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
 	theme: {
 		fontFamily:{
-			'sans': ['Integral'],
-			'roswell': ['Roswell'],
-			'rama-gothic': ['Rama Gothic'],
+			'sans': ['Archivo Variable', 'sans-serif'],
+			'display': ['Anton', 'sans-serif'],
+			'condensed': ['Oswald', 'sans-serif'],
 		},
 		extend: {
 			colors: {
