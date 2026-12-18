@@ -1,55 +1,30 @@
-# Astro Starter Kit: Basics
+# UMLA
 
-```
-npm create astro@latest -- --template basics
-```
+A one-page tribute site for **_UMLA_ (Une main lave l'autre)**, Alpha Wann's 2018 album. It's an animation study: I wanted to see how far I could push a scroll-driven, magazine-style layout with GSAP in about a week.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/astro/tree/latest/examples/basics)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/astro/tree/latest/examples/basics)
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/withastro/astro?devcontainer_path=.devcontainer/basics/devcontainer.json)
+**[Live demo →](https://mvp-umla.vercel.app)** (best on desktop)
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## What's in it
 
-![basics](https://user-images.githubusercontent.com/4677417/186188965-73453154-fdec-4d6b-9c34-cb35c248ae5b.png)
+- **Intro sequence**: a blurred-cover loading screen that hands off to the hero, where the title types itself out and the artist cut-out slides in, all on one GSAP timeline.
+- **Smooth scrolling and pinned sections**: a custom smooth scroller built on `ScrollTrigger.scrollerProxy`, with each full-screen section pinned while you scroll.
+- **A navbar that follows the page**: the logo and links change color for each section so they stay readable on every background.
+- **Tracklist section**: the album's tracklist set as an editorial layout on a 12-column grid.
+- **Lyric cards**: a horizontal snap carousel of quotes linked to the music videos, with a `mix-blend-difference` title layered over the images.
 
+## Stack
 
-## 🚀 Project Structure
+[Astro](https://astro.build) · [GSAP](https://gsap.com) (ScrollTrigger, TextPlugin) · [Tailwind CSS](https://tailwindcss.com) · TypeScript
 
-Inside of your Astro project, you'll see the following folders and files:
+## Run it
 
-```
-/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   └── Card.astro
-│   ├── layouts/
-│   │   └── Layout.astro
-│   └── pages/
-│       └── index.astro
-└── package.json
+```sh
+npm install
+npm run dev     # http://localhost:4321
+npm run build   # static output in dist/
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Notes
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                | Action                                           |
-| :--------------------- | :----------------------------------------------- |
-| `npm install`          | Installs dependencies                            |
-| `npm run dev`          | Starts local dev server at `localhost:3000`      |
-| `npm run build`        | Build your production site to `./dist/`          |
-| `npm run preview`      | Preview your build locally, before deploying     |
-| `npm run astro ...`    | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- This is a fan project with no affiliation to Alpha Wann or Don Dada Records. The album artwork and photos belong to their owners.
+- The smooth-scroll helper in `src/scripts/gsapSmoothScroller.ts` is adapted from GreenSock's community `smoothScroll()` helper.
